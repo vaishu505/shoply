@@ -35,7 +35,7 @@ function App() {
   return (
     <CartProvider>
       <SearchProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/shoply">
           <Toaster position="top-right" />
 
           <Navbar />
