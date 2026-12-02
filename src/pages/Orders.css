@@ -1,0 +1,136 @@
+
+.orders-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.orders-page h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 35px;
+}
+
+.orders-empty {
+  text-align: center;
+  background: #ffffff;
+  padding: 50px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.orders-empty h2 {
+  color: #1f2937;
+}
+
+.orders-empty p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.orders-shop-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #7c3aed;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.orders-shop-button:hover {
+  background: #6d28d9;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.order-card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.order-card-header h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.order-card-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.order-status {
+  background: #f3e8ff;
+  color: #7c3aed;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.order-card-items {
+  padding: 15px 0;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+  color: #4b5563;
+}
+
+.order-item span:first-child {
+  overflow-wrap: anywhere;
+}
+
+.order-item span:last-child {
+  white-space: nowrap;
+}
+
+.order-card-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 18px;
+  border-top: 1px solid #e5e7eb;
+  color: #1f2937;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .orders-page {
+    margin: 25px auto;
+    padding: 0 16px;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-card-header {
+    align-items: flex-start;
+  }
+
+  .order-item {
+    font-size: 14px;
+  }
+}
